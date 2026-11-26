@@ -1,0 +1,20 @@
+.legend { margin-bottom: 1rem; font-size: 0.9em; }
+.legend .badge { font-size: 0.85em; padding: 0.35em 0.6em; }
+.phrase-card {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: #fff;
+}
+.phrase-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: .5rem; }
+.phrase-text { font-size: 1.15em; }
+.language-tag { font-size: .8em; padding: .2em .6em; border-radius: 4px; color: #fff; }
+.language-fi { background: #0d6efd; }
+.language-ru { background: #198754; }
+.phrase-translation { color: #555; margin-bottom: .5rem; }
+.phrase-details { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .4rem .8rem; margin: .5rem 0; }
+.detail-item { font-size: .92em; }
+.detail-label { font-weight: 600; color: #444; margin-right: .25em; }
+.commentary { font-size: .92em; color: #333; background: #f8f9fa; padding: .5rem .75rem; border-radius: 6px; }
+.no-results, .error { text-align: center; padding: 2rem; color: #777; }
